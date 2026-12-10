@@ -41,7 +41,7 @@ This page provides a snapshot of overall business performance.
 ### 2. Product Analysis
 
 <p align="center">
-  <img src="assets/product-analysis.png" alt="Product Analysis page" width="850">
+  <img src="screenshot/Screenshot 2026-12-10 110158.png" alt="Product Analysis page" width="850">
 </p>
 
 This page focuses on product and operational performance.
