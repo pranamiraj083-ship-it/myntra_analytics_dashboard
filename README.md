@@ -22,7 +22,7 @@ The dashboard uses a dark navy and gold visual theme to create a consistent, pol
 
 
 <p align="center">
-  <img src="screenshot/Screenshot 2026-12-10 111200.png" alt="Sales Overview page" width="850">
+  <img src="screenshot/sales_overview.png" alt="Sales Overview page" width="850">
 </p>
 
 This page provides a snapshot of overall business performance.
