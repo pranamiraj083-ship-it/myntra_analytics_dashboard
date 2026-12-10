@@ -4,10 +4,6 @@
   <strong>Turning e-commerce order data into clear, actionable business insights.</strong>
 </p>
 
-<p align="center">
-  <img src="assets/sales-overview.png" alt="Myntra Sales Overview dashboard" width="850">
-</p>
-
 ## Project Overview
 
 The **Myntra Sales & Product Analytics Dashboard** is an interactive Power BI project designed to explore e-commerce sales performance, order trends, product categories, brand contribution, and inventory distribution.
@@ -26,7 +22,7 @@ The dashboard uses a dark navy and gold visual theme to create a consistent, pol
 
 
 <p align="center">
-  <img src="assets/sales-overview.png" alt="Sales Overview page" width="850">
+  <img src="screenshot/Screenshot 2026-12-10 111200.png" alt="Sales Overview page" width="850">
 </p>
 
 This page provides a snapshot of overall business performance.
