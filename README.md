@@ -23,6 +23,8 @@ The dashboard uses a dark navy and gold visual theme to create a consistent, pol
 
 ### 1. Sales Overview
 
+
+
 <p align="center">
   <img src="assets/sales-overview.png" alt="Sales Overview page" width="850">
 </p>
